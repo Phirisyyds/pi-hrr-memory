@@ -1,0 +1,28 @@
+{
+  "name": "pi-hrr-memory",
+  "version": "0.1.0",
+  "description": "Holographic Reduced Representations (HRR) associative memory layer for Pi coding agent — phase-vector encoding + query-token coverage scoring for fuzzy/associative retrieval over Chinese & English text.",
+  "type": "module",
+  "main": "src/hrr.ts",
+  "types": "src/hrr.ts",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "pi",
+    "hermes",
+    "memory",
+    "hrr",
+    "holographic",
+    "vector-symbolic",
+    "associative-memory",
+    "fts5"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types tests/test.mjs"
+  }
+}
